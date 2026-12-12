@@ -115,6 +115,7 @@ window.addEventListener("resize", actualizarBoton);
 actualizarBoton();
 
     if(!_$.device()){
+        alert(_$.device())
         initSupersampling();
     }
     //set_idex();
