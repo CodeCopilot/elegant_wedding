@@ -42,7 +42,7 @@ header#stage > .background                  {
 
 header#stage > .core                        {
                                                 --size: 1;   /* tamaño visible respecto al escenario */
-                                                --ss: 1.2;       /* factor de supersampling: 1.5 ó 2 */
+                                                --ss: 1;       /* factor de supersampling: 1.5 ó 2 */
 
                                                 z-index: 3;
                                                 top: 50%;
