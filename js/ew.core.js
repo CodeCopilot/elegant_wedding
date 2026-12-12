@@ -52,7 +52,6 @@ function initSupersampling() {
         if (core.style.getPropertyValue('--ss') !== next) {
             core.style.setProperty('--ss', next);
             //console.log('--ss =', next);   // descomenta para depurar
-            alert('--ss = ' + next);
         }
     }
 
@@ -115,11 +114,10 @@ window.addEventListener("resize", actualizarBoton);
 actualizarBoton();
 
     if(!_$.device()){
-        alert(_$.device())
+        _$(".core").addClass(".ss");
         initSupersampling();
     }
     //set_idex();
-    alert("ok - css")
     createIdex();
 } );
 
