@@ -1,0 +1,74 @@
+body                                        {
+                                                margin: 0px;
+                                            }
+
+header#stage                                {
+                                                position: absolute;
+                                                /* background-image: radial-gradient(
+                                                    circle at bottom,
+                                                    #121416 0%,
+                                                    #202327 20%,
+                                                    #14171A 100%
+                                                ); */
+                                                background-image: radial-gradient(
+                                                    circle at bottom,
+                                                    #444953 0%,
+                                                    #3B4048 20%,
+                                                    #1b212e 100%
+                                                    /* circle at bottom,
+                                                    #3c485f 0%,
+                                                    #333f53 20%,
+                                                    #1a2131 100% */
+                                                );
+                                                background-color: #14171A;
+                                                height: 100%;
+                                                width: 100%;
+                                            }
+
+header#stage > *                            {
+                                                position: absolute;
+                                                height: 100%;
+                                                width: 100%;
+                                            }                                            
+
+header#stage > .background                  {
+                                                background: url(../img/src/bg_shape.jpg) repeat;
+                                                background-size: 130px;
+                                                /* filter: brightness(80%) contrast(70%) opacity(.07); */
+                                                filter: opacity(.1);
+                                                mix-blend-mode: soft-light;
+                                                z-index: 1;
+                                            }
+
+header#stage > .core                        {
+                                                --size: 1;   /* tamaño visible respecto al escenario */
+                                                --ss: 1.2;       /* factor de supersampling: 1.5 ó 2 */
+
+                                                z-index: 3;
+                                                top: 50%;
+                                                left: 50%;
+                                                width:  calc(100% * var(--size) * var(--ss));
+                                                height: calc(100% * var(--size) * var(--ss));
+                                                transform: translate(-50%, -50%) scale(calc(1 / var(--ss)));
+                                                transform-origin: 50% 50%;
+                                            }
+                                            
+header#stage > .shadow                      {
+                                                background-image: radial-gradient(
+                                                    rgba(238, 255, 3, 0) 0%,
+                                                    rgb(0, 0, 0) 100%
+                                                );
+                                                z-index: 2;
+                                            }                                            
+
+footer                                      {
+                                                position: absolute;
+                                                z-index: 100;
+                                                color: white;
+                                                text-align: right;
+                                                font-size: 10px;
+                                                margin: 0px 10px 10px 0px;
+                                                bottom: 0px;
+                                                right: 10px;
+                                                font-family: Verdana, Arial, sans-serif;
+                                            }                                            
