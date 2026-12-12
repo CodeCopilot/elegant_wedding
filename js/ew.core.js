@@ -52,6 +52,7 @@ function initSupersampling() {
         if (core.style.getPropertyValue('--ss') !== next) {
             core.style.setProperty('--ss', next);
             //console.log('--ss =', next);   // descomenta para depurar
+            alert(console.log('--ss =', next));
         }
     }
 
