@@ -114,7 +114,9 @@ document.addEventListener("fullscreenchange", actualizarBoton);
 window.addEventListener("resize", actualizarBoton);
 actualizarBoton();
 
-    initSupersampling();
+    if(!_$.device()){
+        initSupersampling();
+    }
     //set_idex();
     createIdex();
 } );
