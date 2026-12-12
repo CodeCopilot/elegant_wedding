@@ -119,7 +119,7 @@ actualizarBoton();
         initSupersampling();
     }
     //set_idex();
-    alert("ok")
+    alert("ok - css")
     createIdex();
 } );
 
