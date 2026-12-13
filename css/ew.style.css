@@ -1,3 +1,9 @@
+:root{
+    --size: 1;
+    --ss: 1;
+
+}
+
 body                                        {
                                                 margin: 0px;
                                             }
@@ -41,16 +47,7 @@ header#stage > .background                  {
                                             }
 
 header#stage > .core                        {
-                                                --size: 1;   /* tamaño visible respecto al escenario */
-                                                --ss: 1;       /* factor de supersampling: 1.5 ó 2 */
-
                                                 z-index: 3;
-                                                top: 50%;
-                                                left: 50%;
-                                                width:  calc(100% * var(--size) * var(--ss));
-                                                height: calc(100% * var(--size) * var(--ss));
-                                                transform: translate(-50%, -50%) scale(calc(1 / var(--ss)));
-                                                transform-origin: 50% 50%;
                                             }
                                             
 header#stage > .shadow                      {
@@ -71,4 +68,13 @@ footer                                      {
                                                 bottom: 0px;
                                                 right: 10px;
                                                 font-family: Verdana, Arial, sans-serif;
+                                            } 
+                                            
+.ss                                         {
+                                                top: 50%;
+                                                left: 50%;
+                                                width:  calc(100% * var(--size) * var(--ss)) !important;
+                                                height: calc(100% * var(--size) * var(--ss)) !important;
+                                                transform: translate(-50%, -50%) scale(calc(1 / var(--ss)));
+                                                transform-origin: 50% 50%;
                                             }                                            
